@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromptForge | プロンプト標準化ツール</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Inter:wght@400;500;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">PromptForge</div>
+        <div class="actions">
+            <!-- Save/Load Buttons will be added dynamically -->
+        </div>
+    </header>
+
+    <main>
+        <aside>
+            <h2 class="section-title">Templates</h2>
+            <div id="prompt-list" class="prompt-list">
+                <!-- Prompts will be loaded here -->
+                <div class="loading">Loading prompts...</div>
+            </div>
+        </aside>
+
+        <section class="content-area">
+            <div id="editor-pane" class="editor-pane">
+                <div id="variables-container" class="variables-container">
+                    <!-- Variable inputs will go here -->
+                </div>
+
+                <div class="preview-container">
+                    <div id="preview-box" class="preview-box">
+                        <div class="preview-header">
+                            <span>Final Output Preview</span>
+                            <button id="copy-btn" class="action-btn">Copy All</button>
+                        </div>
+                        <div id="preview-content" class="preview-content">
+                            <!-- Live preview of the compiled prompt -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="empty-state" class="empty-state" style="display: none;">
+                <p>テンプレートを選択して開始してください</p>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
